@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+wheels/
+*.egg-info/
+.python_packages/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Package and experiment outputs
+data/
+outputs/
+models/
+artifacts/
+
+# Generated machine-learning files
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.bin
+*.model
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+*.local
+
+# Assignment and report artifacts
+Assignment 1.pdf
+report.pdf
+A1_20236113_20236118.zip
